@@ -15,7 +15,8 @@ import java.net.MalformedURLException;
 public class CrossBrowserLoginTest {
 
     private LoginPage loginPage;
-    private static final String BASE_URL = "https://the-internet.herokuapp.com/login";
+    private static final String BASE_URL = "https://practicetestautomation.com/practice-test-login/";
+
 
     @Parameters({"browser"})
     @BeforeMethod
